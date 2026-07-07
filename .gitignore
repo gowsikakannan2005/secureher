@@ -1,0 +1,14 @@
+# Models
+*.pt
+*.keras
+*.h5
+
+# Dataset
+models/gender_dataset/
+
+# Generated files
+data/
+logs/
+debug_faces/
+sample_videos/
+__pycache__/

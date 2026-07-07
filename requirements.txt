@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+streamlit
+pandas
+numpy
+plotly
+lapx
+pygame
+psutil
+tensorflow
+huggingface_hub
