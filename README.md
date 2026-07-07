@@ -1,37 +1,20 @@
-# SecureHer: Smart Analytics for Women Safety Monitoring
+## Model Files
 
-An intelligent CCTV surveillance platform that proactively identifies potential threats to women in public spaces through real-time video analytics, gender classification, and threat detection.
+The model files are not included in this repository because of their size.
 
-## Tech Stack
-- Backend: Python
-- Computer Vision: OpenCV, YOLOv8, InsightFace
-- Frontend: Streamlit
-- Database: SQLite
-- Data Processing: Pandas, NumPy
-- Visualization: Plotly
+Download the following files and place them in the `models/` folder:
 
-## Setup Instructions
+- yolov8n.pt
+- gender_mobilenetv2.keras
 
-1. Install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
+After downloading, install the dependencies:
 
-2. Run the application:
-   ```bash
-   python main.py
-   ```
-   Or directly:
-   ```bash
-   streamlit run dashboard/app.py
-   ```
+```bash
+pip install -r requirements.txt
+```
 
-## Usage
+Run the application:
 
-1. Select "Demo Mode" for testing without live analytics/database population.
-2. Upload a CCTV footage or select Webcam.
-3. Click "Start Processing" to begin real-time analytics.
-4. Click "Export Incident Report (CSV)" to download logs.
-
-## Logs
-Detailed logs and event history are saved to SQLite `data/incidents.db`. Debug crops for InsightFace classification are stored in `debug_faces/`.
+```bash
+python main.py
+```
